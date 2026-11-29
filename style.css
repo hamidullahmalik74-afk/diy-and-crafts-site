@@ -82,3 +82,7 @@ footer .meta{color:#CBBFA9}
 /* Responsive */
 @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.cat-grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:36px}}
 @media (max-width:600px){.grid,.cat-grid,.related-grid{grid-template-columns:1fr}.hero{padding:36px 20px 28px}.hero h1{font-size:30px}.hero p{font-size:17px}.article h1{font-size:28px}.topnav-inner{justify-content:center;text-align:center}}
+
+/* Download box */
+.download-box{background:#FFF6E8;border:1px solid var(--terra);border-radius:12px;padding:16px 18px;margin:20px 0}
+.download-box a{color:var(--terra);font-weight:700}
